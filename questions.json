@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Khi mở trang Bách khoa toàn thư mở tiếng Việt (https://vi.wikipedia.org), người dùng có thể nhận biết những thành phần và thông tin chính nào trên trang?",
+    "options": [
+      "Bảng tổng hợp nhiệt độ thấp nhất, cao nhất và cảnh báo lũ quét của các tỉnh.",
+      "Chỉ có khung xem lịch phát sóng truyền hình theo từng khung giờ trong ngày.",
+      "Tên và biểu tượng của trang, ô nhập từ/cụm từ cần tra cứu, các mục chính của trang, thông tin giới thiệu chung và các mục như Bài viết chọn lọc, Bạn có biết....",
+      "Danh sách các kênh truyền hình VTV1 đến VTV9 phát trực tuyến."
+    ],
+    "answer": "Tên và biểu tượng của trang, ô nhập từ/cụm từ cần tra cứu, các mục chính của trang, thông tin giới thiệu chung và các mục như Bài viết chọn lọc, Bạn có biết...."
+  },
+  {
+    "question": "Trên trang thông tin thời tiết của Trung tâm Dự báo Khí tượng Thủy văn Quốc gia (khituongvietnam.gov.vn), người xem có thể thực hiện những thao tác hoặc xem những thông tin chính nào?",
+    "options": [
+      "Chỉ xem được danh sách bài viết chọn lọc của bách khoa toàn thư mở.",
+      "Chỉ nhập từ khóa vào ô tìm kiếm của bách khoa toàn thư mà không có tin thời tiết.",
+      "Chỉ chọn các kênh truyền hình số VTV để xem trực tuyến.",
+      "Thông tin thời tiết, dự báo thời tiết, tin cảnh báo thiên tai."
+    ],
+    "answer": "Thông tin thời tiết, dự báo thời tiết, tin cảnh báo thiên tai."
+  },
+  {
+    "question": "Khi truy cập trang thông tin của Đài Truyền hình Việt Nam (vtvgo.vn), thông tin chính nào hiển thị trên trang để người dùng theo dõi?",
+    "options": [
+      "Danh sách các kênh truyền hình, khung phát trực tiếp, lịch phát sóng trong ngày.",
+      "Bản đồ phân vùng rủi ro thiên tai và tóm tắt nhiệt độ từng khu vực.",
+      "Thông tin giới thiệu số lượng bài viết và thành viên của Wikipedia tiếng Việt.",
+      "Nút lưu Bookmark địa chỉ trang dự báo khí tượng thủy văn."
+    ],
+    "answer": "Danh sách các kênh truyền hình, khung phát trực tiếp, lịch phát sóng trong ngày."
+  },
+  {
+    "question": "Trên trang web giới thiệu của một thư viện trực tuyến, việc quan sát thanh danh mục và khu vực nội dung chính giúp em biết được điều gì?",
+    "options": [
+      "Nhiệt độ ngoài trời tại nơi đặt máy chủ.",
+      "Các nhóm sách/tài liệu hiện có, sách mới giới thiệu, ô tìm kiếm sách và hướng dẫn mượn đọc tài liệu.",
+      "Chiều dài của sợi dây cáp màn hình máy tính.",
+      "Hãng sản xuất của chiếc ghế ngồi trước bàn máy tính."
+    ],
+    "answer": "Các nhóm sách/tài liệu hiện có, sách mới giới thiệu, ô tìm kiếm sách và hướng dẫn mượn đọc tài liệu."
+  },
+  {
+    "question": "Công dụng chính của máy tìm kiếm là gì?",
+    "options": [
+      "Tự động soạn thảo toàn bộ bài văn thay cho học sinh mà không cần đọc.",
+      "Thay thế thiết bị loa ngoài để phát âm thanh cho máy tính.",
+      "Hỗ trợ người dùng tìm kiếm các trang web và thông tin trên Internet theo từ khóa yêu cầu.",
+      "Khóa toàn bộ bàn phím máy tính khi không sử dụng."
+    ],
+    "answer": "Hỗ trợ người dùng tìm kiếm các trang web và thông tin trên Internet theo từ khóa yêu cầu."
+  },
+  {
+    "question": "Chọn cụm từ thích hợp điền vào chỗ trống trong phát biểu sau: \"Máy tìm kiếm là công cụ hỗ trợ ...(1)... trên Internet theo yêu cầu của người sử dụng. Kết quả tìm kiếm là danh sách các ...(2)...\"",
+    "options": [
+      "(1) từ khóa; (2) tìm kiếm thông tin.",
+      "(1) liên kết; (2) từ khóa.",
+      "(1) tìm kiếm thông tin; (2) từ khóa.",
+      "(1) tìm kiếm thông tin; (2) liên kết."
+    ],
+    "answer": "(1) tìm kiếm thông tin; (2) liên kết."
+  },
+  {
+    "question": "Khi em muốn tìm thông tin học tập trên Internet nhưng chưa biết địa chỉ website cụ thể, máy tìm kiếm giúp ích như thế nào?",
+    "options": [
+      "Chỉ cần nhập từ khóa liên quan, máy tìm kiếm sẽ trả về danh sách các liên kết trỏ đến những trang web chứa thông tin cần tìm.",
+      "Máy tìm kiếm sẽ tự động tắt nguồn máy tính sau 5 giây.",
+      "Máy tìm kiếm giúp in tài liệu ra giấy mà không cần máy in.",
+      "Máy tìm kiếm tự động kết nối dây mạng cho máy tính để bàn."
+    ],
+    "answer": "Chỉ cần nhập từ khóa liên quan, máy tìm kiếm sẽ trả về danh sách các liên kết trỏ đến những trang web chứa thông tin cần tìm."
+  },
+  {
+    "question": "Chọn các cụm từ thích hợp lần lượt điền vào chỗ trống (1), (2) trong các câu sau: a) Kết quả tìm kiếm trả về là danh sách các ...(1)... trỏ đến trang web phù hợp. b) Để tìm thông tin nhanh và chính xác, cần chọn ...(2)... phù hợp.",
+    "options": [
+      "(1) từ khóa; (2) liên kết.",
+      "(1) liên kết; (2) từ khóa.",
+      "(1) tìm kiếm thông tin; (2) liên kết.",
+      "(1) từ khóa; (2) tìm kiếm thông tin."
+    ],
+    "answer": "(1) liên kết; (2) từ khóa."
+  },
+  {
+    "question": "Để tìm kiếm thông tin về nguyên nhân và cách phòng tránh bệnh cận thị học đường, bộ từ khóa nào sau đây ngắn gọn và sát mục đích tìm kiếm nhất?",
+    "options": [
+      "danh sách các cửa hàng bán kính mắt",
+      "nguyên nhân bệnh cận thị",
+      "nguyên nhân và cách phòng tránh cận thị học đường",
+      "bệnh cận thị"
+    ],
+    "answer": "nguyên nhân và cách phòng tránh cận thị học đường"
+  },
+  {
+    "question": "Khi muốn tìm vai trò của tầng ozon đối với sự sống trên Trái Đất và muốn thu hẹp phạm vi kết quả để tìm chính xác cụm từ đó, cách nhập từ khóa nào phù hợp nhất?",
+    "options": [
+      "cấu tạo các tầng khí quyển của Trái Đất",
+      "\"vai trò của tầng ozon\"",
+      "vai trò của tầng ozon",
+      "biện pháp tiết kiệm điện trong gia đình"
+    ],
+    "answer": "\"vai trò của tầng ozon\""
+  },
+  {
+    "question": "Bạn Minh cần tìm cách phân loại rác thải sinh hoạt tại nguồn để làm áp phích tuyên truyền bảo vệ môi trường. Từ khóa nào phù hợp nhất với mục đích của Minh?",
+    "options": [
+      "cách phân loại rác thải sinh hoạt tại nguồn",
+      "quy trình sản xuất bao bì nhựa công nghiệp",
+      "lịch thu gom rác ở khu chế xuất",
+      "tác hại của tiếng ồn giao thông đô thị"
+    ],
+    "answer": "cách phân loại rác thải sinh hoạt tại nguồn"
+  },
+  {
+    "question": "Để tìm tóm tắt nội dung và ý nghĩa truyền thuyết Thánh Gióng phục vụ bài soạn Ngữ văn lớp 6, bộ từ khóa nào sau đây chính xác nhất?",
+    "options": [
+      "truyền thuyết Thánh Gióng",
+      "tóm tắt nội dung và ý nghĩa truyền thuyết Thánh Gióng",
+      "truyền thuyết Thánh Gióng lớp 6",
+      "Thánh Gióng Ngữ văn lớp 6"
+    ],
+    "answer": "tóm tắt nội dung và ý nghĩa truyền thuyết Thánh Gióng"
+  },
+  {
+    "question": "Vì sao máy tính và điện thoại thông minh được xem là công cụ hiệu quả để thu thập và lưu trữ thông tin?",
+    "options": [
+      "Chỉ hoạt động khi không có điện và không lưu được dữ liệu vào bộ nhớ.",
+      "Chỉ ghi được tối đa một trang chữ ngắn rồi tự xóa sau vài phút.",
+      "Lưu trữ được lượng lớn dữ liệu trên ổ cứng, thẻ nhớ, đám mây và thu thập thông tin nhanh qua cảm biến, bàn phím, camera, mạng.",
+      "Không thể tiếp nhận dữ liệu đầu vào từ bàn phím hay thiết bị kết nối."
+    ],
+    "answer": "Lưu trữ được lượng lớn dữ liệu trên ổ cứng, thẻ nhớ, đám mây và thu thập thông tin nhanh qua cảm biến, bàn phím, camera, mạng."
+  },
+  {
+    "question": "Ví dụ nào sau đây thể hiện rõ máy tính và thiết bị số là công cụ hiệu quả để xử lí thông tin?",
+    "options": [
+      "Dùng bút chì chép lại điểm kiểm tra từng bạn vào sổ tay giấy.",
+      "Phần mềm trên máy tính tự động cộng điểm, tính điểm trung bình và sắp xếp thứ hạng cho cả lớp chỉ trong vài giây.",
+      "Cất giữ tập hồ sơ giấy trong tủ khóa mà không tính toán gì.",
+      "Gập đôi tờ báo cũ để kê bàn học."
+    ],
+    "answer": "Phần mềm trên máy tính tự động cộng điểm, tính điểm trung bình và sắp xếp thứ hạng cho cả lớp chỉ trong vài giây."
+  },
+  {
+    "question": "Tình huống nào sau đây minh họa máy tính và thiết bị số hỗ trợ truyền thông tin hiệu quả?",
+    "options": [
+      "Đợi đến cuối năm mới gửi thư tay qua đường bưu điện cho người ở nước ngoài.",
+      "Chôn thông tin xuống đất để không ai đọc được.",
+      "Gửi báo cáo, hình ảnh và trao đổi trực tuyến qua thư điện tử, ứng dụng nhắn tin trên mạng máy tính.",
+      "Chỉ ghi chú một mình vào quyển vở nháp đóng kín."
+    ],
+    "answer": "Gửi báo cáo, hình ảnh và trao đổi trực tuyến qua thư điện tử, ứng dụng nhắn tin trên mạng máy tính."
+  },
+  {
+    "question": "Trong các ví dụ dưới đây, tình huống nào thể hiện đầy đủ cả việc thu thập, lưu trữ, xử lí và truyền thông tin nhờ thiết bị số?",
+    "options": [
+      "Chỉ bật màn hình máy tính để xem đồng hồ treo tường.",
+      "Chỉ dùng đèn pin chiếu sáng lối đi vào buổi tối.",
+      "Chỉ dùng thước kẻ đo độ dài đoạn thẳng trên giấy.",
+      "Học sinh nhập số liệu sách quyên góp của các tổ, tính tổng trên bảng tính, lưu tệp vào máy và gửi qua thư điện tử cho lớp trưởng."
+    ],
+    "answer": "Học sinh nhập số liệu sách quyên góp của các tổ, tính tổng trên bảng tính, lưu tệp vào máy và gửi qua thư điện tử cho lớp trưởng."
+  },
+  {
+    "question": "Khi đi dã ngoại cùng lớp, học sinh dùng máy ảnh số hoặc điện thoại chụp ảnh ghi nhận hiện trường, lưu tệp ảnh vào thẻ nhớ rồi gửi cho nhóm qua mạng. Điều này cho thấy thiết bị số hiệu quả ở khía cạnh nào?",
+    "options": [
+      "Giúp thu thập, lưu trữ và chia sẻ thông tin nhanh chóng, thuận tiện.",
+      "Làm mất hết dữ liệu ngay sau khi chụp ảnh.",
+      "Chỉ dùng để nghe radio FM thông thường.",
+      "Không cho phép sao chép hay gửi ảnh cho người khác."
+    ],
+    "answer": "Giúp thu thập, lưu trữ và chia sẻ thông tin nhanh chóng, thuận tiện."
+  },
+  {
+    "question": "Tại sao các cơ quan, trường học và doanh nghiệp ngày nay đều ưu tiên dùng máy tính và các thiết bị số để quản lí hồ sơ, số liệu?",
+    "options": [
+      "Vì máy tính tự làm mọi việc mà không cần con người đặt mục đích.",
+      "Vì khả năng lưu trữ lớn, tìm kiếm nhanh, tính toán chính xác và truyền tải thuận tiện giúp tiết kiệm thời gian, công sức.",
+      "Vì thiết bị số không bao giờ cần sao lưu dữ liệu.",
+      "Vì chỉ có thể đọc dữ liệu khi tắt nguồn thiết bị."
+    ],
+    "answer": "Vì khả năng lưu trữ lớn, tìm kiếm nhanh, tính toán chính xác và truyền tải thuận tiện giúp tiết kiệm thời gian, công sức."
+  },
+  {
+    "question": "So với việc ghi chép và tính toán hoàn toàn thủ công trên giấy, việc dùng máy tính xử lí bảng thống kê dân số hoặc điểm thi mang lại lợi ích gì?",
+    "options": [
+      "Làm tăng sai sót khi cộng trừ hàng nghìn số liệu.",
+      "Không thể sắp xếp hay lọc dữ liệu theo yêu cầu.",
+      "Xử lí khối lượng dữ liệu lớn nhanh, chính xác, dễ chỉnh sửa và dễ tra cứu lại khi cần.",
+      "Chỉ hiển thị được một dòng chữ duy nhất trên màn hình."
+    ],
+    "answer": "Xử lí khối lượng dữ liệu lớn nhanh, chính xác, dễ chỉnh sửa và dễ tra cứu lại khi cần."
+  },
+  {
+    "question": "Trong học tập môn Tin học và các môn khác, học sinh sử dụng máy tính để tìm tài liệu, lập bảng tổng hợp và trao đổi bài nhóm thể hiện điều gì?",
+    "options": [
+      "Máy tính là vật mang tin tĩnh không có chức năng xử lí.",
+      "Máy tính chỉ dùng để chơi trò chơi giải trí.",
+      "Máy tính không thể kết nối với các thiết bị khác.",
+      "Thiết bị số là công cụ hỗ trợ đắc lực cho thu thập, lưu trữ, xử lí và truyền thông tin phục vụ học tập."
+    ],
+    "answer": "Thiết bị số là công cụ hỗ trợ đắc lực cho thu thập, lưu trữ, xử lí và truyền thông tin phục vụ học tập."
+  },
+  {
+    "question": "Trường hợp nào sau đây cho thấy mạng không dây (như Wi-Fi) tiện dụng hơn mạng có dây?",
+    "options": [
+      "Học sinh dùng máy tính bảng hoặc điện thoại di chuyển quanh sân trường để làm bài tập nhóm mà không bị vướng dây cáp.",
+      "Kết nối cố định hai máy để bàn đặt sát nhau tại một vị trí không bao giờ di chuyển.",
+      "Khi khu vực hoàn toàn không có bộ phát sóng không dây.",
+      "Khi cần đường truyền cố định hoàn toàn không bị ảnh hưởng bởi vật cản sóng."
+    ],
+    "answer": "Học sinh dùng máy tính bảng hoặc điện thoại di chuyển quanh sân trường để làm bài tập nhóm mà không bị vướng dây cáp."
+  },
+  {
+    "question": "Khi gia đình có nhiều thiết bị di động (điện thoại, máy tính bảng, laptop) sử dụng ở nhiều phòng khác nhau, vì sao mạng không dây thường tiện dụng hơn kéo dây mạng tới từng thiết bị?",
+    "options": [
+      "Vì mạng không dây bắt buộc phải nối dây đồng dài tới từng điện thoại.",
+      "Vì mạng không dây dễ kết nối cho nhiều thiết bị di động, linh hoạt vị trí và không cần đi dây rườm rà qua các phòng.",
+      "Vì mạng không dây không cần nguồn điện ở thiết bị phát.",
+      "Vì mạng không dây chỉ dùng được khi đứng sát ngay cạnh thiết bị."
+    ],
+    "answer": "Vì mạng không dây dễ kết nối cho nhiều thiết bị di động, linh hoạt vị trí và không cần đi dây rườm rà qua các phòng."
+  },
+  {
+    "question": "Tại quán cà phê, thư viện hoặc phòng học mở, mạng không dây (Wi-Fi) mang lại sự tiện lợi nào so với mạng có dây?",
+    "options": [
+      "Chỉ cho phép kết nối tối đa một thiết bị duy nhất.",
+      "Không thể dùng cho máy tính xách tay hay điện thoại thông minh.",
+      "Khách và học sinh có thể truy cập mạng thuận tiện tại nhiều vị trí mà không cần cắm cáp mạng trực tiếp.",
+      "Làm thiết bị nặng thêm do phải mang theo cuộn dây mạng."
+    ],
+    "answer": "Khách và học sinh có thể truy cập mạng thuận tiện tại nhiều vị trí mà không cần cắm cáp mạng trực tiếp."
+  },
+  {
+    "question": "Trong một lớp học có học sinh sử dụng máy tính bảng để tra cứu bản đồ hoặc làm khảo sát trực tuyến, vì sao mạng không dây tiện dụng hơn mạng có dây?",
+    "options": [
+      "Vì mạng không dây thay thế hoàn toàn sách giáo khoa giấy.",
+      "Vì máy tính bảng không có cổng cắm cáp mạng chuẩn.",
+      "Vì mạng không dây làm tăng số lượng dây điện trên sàn lớp.",
+      "Vì không cần dây nối tới từng máy tính bảng, giúp lớp học gọn gàng và dễ di chuyển thiết bị giữa các nhóm."
+    ],
+    "answer": "Vì không cần dây nối tới từng máy tính bảng, giúp lớp học gọn gàng và dễ di chuyển thiết bị giữa các nhóm."
+  },
+  {
+    "question": "Khái niệm World Wide Web (WWW) được hiểu sơ lược như thế nào?",
+    "options": [
+      "Hệ thống các thông tin được liên kết với nhau trên Internet, truy cập thông qua các trang web.",
+      "Một loại dây cáp nối các máy tính trong phòng thực hành.",
+      "Tên gọi của một bàn phím máy tính không dây.",
+      "Phần mềm dùng để vẽ hình trên giấy."
+    ],
+    "answer": "Hệ thống các thông tin được liên kết với nhau trên Internet, truy cập thông qua các trang web."
+  },
+  {
+    "question": "Trình duyệt web (ví dụ: Google Chrome, Microsoft Edge, Cốc Cốc) là gì?",
+    "options": [
+      "Một thiết bị lưu trữ gắn ngoài dùng để sao lưu tệp.",
+      "Phần mềm ứng dụng giúp người dùng truy cập và hiển thị các trang web trên Internet.",
+      "Một loại ổ cắm điện dùng cho máy tính để bàn.",
+      "Tên gọi của một máy in tài liệu."
+    ],
+    "answer": "Phần mềm ứng dụng giúp người dùng truy cập và hiển thị các trang web trên Internet."
+  },
+  {
+    "question": "Phát biểu nào sau đây nêu đúng khái niệm website?",
+    "options": [
+      "Một loại máy in màu dùng trong văn phòng.",
+      "Tập hợp các trang web liên quan được tổ chức dưới một địa chỉ truy cập chung trên Internet.",
+      "Một thanh kim loại dùng để cố định thùng máy tính.",
+      "Một loại pin sạc dự phòng cho điện thoại."
+    ],
+    "answer": "Tập hợp các trang web liên quan được tổ chức dưới một địa chỉ truy cập chung trên Internet."
+  },
+  {
+    "question": "Khi mở trang chủ của một website thư viện trường học, thông tin chính nào thường xuất hiện để người dùng biết đang ở trang nào?",
+    "options": [
+      "Tên/biểu trưng (logo) của thư viện và thanh các mục chính (như Giới thiệu, Danh mục sách, Tin tức, Liên hệ).",
+      "Nhiệt độ bên trong bộ vi xử lí của máy tính.",
+      "Số lần nhấn chuột kể từ khi bật máy.",
+      "Tên các tệp tin hệ thống ẩn trong máy."
+    ],
+    "answer": "Tên/biểu trưng (logo) của thư viện và thanh các mục chính (như Giới thiệu, Danh mục sách, Tin tức, Liên hệ)."
+  },
+  {
+    "question": "Quan sát trang chủ của một trang web tin tức thiếu nhi có các chuyên mục Khoa học, Đọc sách, Góc sáng tạo và các bài viết nổi bật, thông tin chính nào cho biết nội dung trọng tâm của trang?",
+    "options": [
+      "Kích thước khung viền của cửa sổ trình duyệt.",
+      "Tiêu đề chuyên mục, các bài viết/tin tức nổi bật và các liên kết dẫn tới nội dung chi tiết.",
+      "Độ phân giải của webcam gắn trên màn hình.",
+      "Màu sắc của nút tắt nguồn trên thân máy."
+    ],
+    "answer": "Tiêu đề chuyên mục, các bài viết/tin tức nổi bật và các liên kết dẫn tới nội dung chi tiết."
+  },
+  {
+    "question": "Khi xem một trang web thông báo kế hoạch hoạt động ngoại khóa của nhà trường, người đọc có thể nhận biết nhanh các thông tin chính nào trên trang?",
+    "options": [
+      "Tốc độ đường truyền của cáp quang ngoài phố.",
+      "Dung lượng trống của thẻ nhớ máy ảnh.",
+      "Tên hoạt động, thời gian, địa điểm tổ chức và các thông báo/hướng dẫn liên quan được hiển thị trên trang.",
+      "Phiên bản hệ điều hành cài trên máy chủ."
+    ],
+    "answer": "Tên hoạt động, thời gian, địa điểm tổ chức và các thông báo/hướng dẫn liên quan được hiển thị trên trang."
+  },
+  {
+    "question": "Máy tìm kiếm (ví dụ: Google, Bing) có công dụng chính nào sau đây?",
+    "options": [
+      "Giúp người dùng tìm kiếm các trang web và thông tin liên quan trên Internet nhanh chóng thông qua từ khóa.",
+      "Giúp tăng tốc độ quay của quạt làm mát trong máy tính.",
+      "Giúp thay thế bàn phím và chuột máy tính.",
+      "Giúp tự động đóng khung viền khi in tài liệu ra giấy."
+    ],
+    "answer": "Giúp người dùng tìm kiếm các trang web và thông tin liên quan trên Internet nhanh chóng thông qua từ khóa."
+  },
+  {
+    "question": "Khi cần tìm thông tin về một chủ đề học tập trên Internet nhưng chưa nhớ chính xác địa chỉ website, em sử dụng máy tìm kiếm để làm gì?",
+    "options": [
+      "Để xóa toàn bộ lịch sử học tập trên máy.",
+      "Để ngắt kết nối Wi-Fi của thiết bị.",
+      "Để chuyển đổi định dạng tệp âm thanh thành tệp ảnh.",
+      "Để nhập từ khóa và nhận danh sách các liên kết trang web phù hợp với nội dung cần tìm."
+    ],
+    "answer": "Để nhập từ khóa và nhận danh sách các liên kết trang web phù hợp với nội dung cần tìm."
+  },
+  {
+    "question": "Để tìm nguyên nhân và cách khắc phục hiện tượng ô nhiễm tiếng ồn ở đô thị phục vụ bài thảo luận nhóm, bộ từ khóa nào sau đây ngắn gọn và sát mục đích tìm kiếm nhất?",
+    "options": [
+      "nguyên nhân và cách khắc phục ô nhiễm tiếng ồn đô thị",
+      "hiện tượng ô nhiễm tiếng ồn ở đô thị",
+      "danh sách các đô thị lớn ở nước ta",
+      "cách khắc phục hiện tượng ô nhiễm tiếng ồn"
+    ],
+    "answer": "nguyên nhân và cách khắc phục ô nhiễm tiếng ồn đô thị"
+  },
+  {
+    "question": "Vì sao việc lựa chọn từ khoá tìm kiếm phù hợp lại rất quan trọng khi sử dụng máy tìm kiếm trên Internet?",
+    "options": [
+      "Vì giúp người dùng không cần kết nối mạng vẫn mở được trang web.",
+      "Vì giúp máy tính tự động lưu trữ mọi trang web vào ổ đĩa.",
+      "Vì giúp tăng dung lượng pin cho điện thoại và máy tính bảng.",
+      "Vì giúp tìm kiếm thông tin nhanh và chính xác hơn."
+    ],
+    "answer": "Vì giúp tìm kiếm thông tin nhanh và chính xác hơn."
+  },
+  {
+    "question": "Chọn cụm từ thích hợp điền vào chỗ trống trong phát biểu sau: \"Máy tìm kiếm là công cụ hỗ trợ ... (1) ... trên Internet theo yêu cầu của người sử dụng. Kết quả tìm kiếm là danh sách các ... (2) ...\"",
+    "options": [
+      "(1) tìm kiếm thông tin; (2) từ khoá.",
+      "(1) từ khoá; (2) tìm kiếm thông tin.",
+      "(1) liên kết; (2) từ khoá.",
+      "(1) tìm kiếm thông tin; (2) liên kết."
+    ],
+    "answer": "(1) tìm kiếm thông tin; (2) liên kết."
+  },
+  {
+    "question": "Chọn các cụm từ thích hợp lần lượt điền vào chỗ trống (1), (2) trong các câu sau: a) Kết quả tìm kiếm trả về là danh sách các ... (1) ... trỏ đến trang web phù hợp. b) Để tìm thông tin nhanh và chính xác, cần chọn ... (2) ... phù hợp.",
+    "options": [
+      "(1) tìm kiếm thông tin; (2) liên kết.",
+      "(1) từ khoá; (2) tìm kiếm thông tin.",
+      "(1) liên kết; (2) từ khoá.",
+      "(1) từ khoá; (2) liên kết."
+    ],
+    "answer": "(1) liên kết; (2) từ khoá."
+  },
+  {
+    "question": "Khi tìm kiếm thông tin về vai trò của tầng ozon, việc đặt từ khoá trong dấu ngoặc kép (\"vai trò của tầng ozon\") so với không dùng dấu ngoặc kép (vai trò của tầng ozon) mang lại kết quả như thế nào?",
+    "options": [
+      "Số lượng liên kết kết quả hiển thị ít hơn.",
+      "Số lượng liên kết kết quả hiển thị nhiều hơn gấp nhiều lần.",
+      "Máy tìm kiếm không trả về bất kì liên kết nào.",
+      "Kết quả hiển thị hoàn toàn giống nhau về số lượng và thứ tự."
+    ],
+    "answer": "Số lượng liên kết kết quả hiển thị ít hơn."
+  },
+  {
+    "question": "Khi cần tìm cách phòng chống bệnh sốt xuất huyết cho bài thuyết trình Khoa học tự nhiên, em nên chọn từ khóa nào sau đây?",
+    "options": [
+      "thời tiết ngày mai tại hà nội",
+      "cách phòng chống bệnh sốt xuất huyết",
+      "từ điển tiếng Anh sang tiếng Việt",
+      "lịch chiếu phim cuối tuần"
+    ],
+    "answer": "cách phòng chống bệnh sốt xuất huyết"
+  },
+  {
+    "question": "Khi muốn tìm công thức tính chu vi và diện tích hình chữ nhật để ôn tập môn Toán, từ khóa nào sát với mục đích tìm kiếm nhất?",
+    "options": [
+      "lịch sử phát minh bóng đèn",
+      "dự báo bão trên biển đông",
+      "công thức tính chu vi diện tích hình chữ nhật",
+      "hướng dẫn đăng kí tài khoản email"
+    ],
+    "answer": "công thức tính chu vi diện tích hình chữ nhật"
+  },
+  {
+    "question": "Phát biểu nào sau đây nêu đúng vai trò của từ khoá tìm kiếm khi tra cứu thông tin trên Internet?",
+    "options": [
+      "Từ khoá không ảnh hưởng đến kết quả của máy tìm kiếm.",
+      "Chỉ cần nhập các kí tự bất kì vẫn luôn tìm được thông tin chính xác.",
+      "Từ khoá chỉ dùng để đặt mật khẩu bảo vệ tài khoản thư điện tử.",
+      "Từ khoá tìm kiếm rất quan trọng, chọn đúng từ khoá giúp tìm thông tin nhanh và chính xác."
+    ],
+    "answer": "Từ khoá tìm kiếm rất quan trọng, chọn đúng từ khoá giúp tìm thông tin nhanh và chính xác."
+  }
+]
